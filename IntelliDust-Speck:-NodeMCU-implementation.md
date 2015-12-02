@@ -1,1 +1,1 @@
-# Welcome to the IntelliDust-speck wiki!
+Welcome to the IntelliDust-speck wiki!
